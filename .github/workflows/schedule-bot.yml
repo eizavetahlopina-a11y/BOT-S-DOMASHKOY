@@ -2,7 +2,7 @@ name: Schedule bot (one-shot)
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -47,6 +47,8 @@ jobs:
 
       - name: Persist state back to repo
         run: |
+          # Один коммит в сутки поддерживает активность репозитория,
+          # чтобы GitHub не отключил расписание за 60 дней без активности.
           TODAY=$(date -u +%F)
           if [ "$(cat data/last_run.txt 2>/dev/null || true)" != "$TODAY" ]; then
             echo "$TODAY" > data/last_run.txt
