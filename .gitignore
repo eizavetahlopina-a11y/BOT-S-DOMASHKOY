@@ -1,0 +1,1 @@
+.env __pycache__/ *.py[cod] *.log data/ .venv/ venv/
