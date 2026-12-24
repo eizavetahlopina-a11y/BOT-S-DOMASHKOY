@@ -1,0 +1,3019 @@
+{
+  "subscribers": [
+    1186471867,
+    7622953786
+  ],
+  "pdf_hash": "8fe1c8beeec3d0c5366d48e42c2aede8ee83496b8f8acc196c89a2e7edfa0751",
+  "weeks": {
+    "21.12.2026-27.12.2026|«18» декабря 2026": {
+      "week_id": "21.12.2026-27.12.2026|«18» декабря 2026",
+      "header_range_text": "21.12.2026 – 27.12.2026",
+      "approval_date": "«18» декабря 2026",
+      "content_hash": "683014a0e356c57ef300cafd682edc6ca93285b664a90ad830425bd964d2c22c",
+      "image_hash": "43f26492d770818aac18cb0988a3389fee153648c48af5d1cca14a15ef946e6f",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "21.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "16-00 ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "22.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЗАЧЕТ ПО ДИСЦИПЛИНЕ ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "23.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЗАЧЕТ ПО ДИСЦИПЛИНЕ ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "24.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "25.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "26.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗАЧЕТ ПО ДИСЦИПЛИНЕ ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЗАЧЕТ ПО ДИСЦИПЛИНЕ ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "27.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗАЧЕТ ПО ДИСЦИПЛИНЕ УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "11-00 ЗАЧЕТ ПО ДИСЦИПЛИНЕ КРИМИНАЛИСТИКА",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "13-00 ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        }
+      ]
+    },
+    "14.12.2026-20.12.2026|«11» декабря 2026": {
+      "week_id": "14.12.2026-20.12.2026|«11» декабря 2026",
+      "header_range_text": "14.12.2026 – 20.12.2026",
+      "approval_date": "«11» декабря 2026",
+      "content_hash": "2818c15c0edafb959ea6fa7b13d18fa5389dd3a9272ac2fe38737dedfa819ae9",
+      "image_hash": "e5e0517458b549e94e950a55651dbdf78db4d7b7f8cda945c5a14ecad8d8df7a",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "14.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "15.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "16.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "17.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "18.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "19.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "20.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        }
+      ]
+    },
+    "07.12.2026-13.12.2026|«04» декабря 2026": {
+      "week_id": "07.12.2026-13.12.2026|«04» декабря 2026",
+      "header_range_text": "07.12.2026 – 13.12.2026",
+      "approval_date": "«04» декабря 2026",
+      "content_hash": "d759a7fb23e2816b321d32d9acdbcf6f710c6ecc34a5d6653554c53f075db4f5",
+      "image_hash": "af5c90510d209f3fa21cbeee60828b8076a7c487764ca869cb65b8551a324ce1",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "07.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "08.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "09.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "10.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗАЩИТА КУРСОВОЙ РАБОТЫ ПО ДИСЦИПЛИНЕ ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ЗАЧЕТ ПО ДИСЦИПЛИНЕ ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "11.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "17-30 ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "12.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-2",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "13.12.2026",
+          "lessons": []
+        }
+      ]
+    },
+    "30.11.2026-06.12.2026|«27» ноября 2026": {
+      "week_id": "30.11.2026-06.12.2026|«27» ноября 2026",
+      "header_range_text": "30.11.2026 – 06.12.2026",
+      "approval_date": "«27» ноября 2026",
+      "content_hash": "5b9ce308dd46caf57a3a50c769382f5cd861ced1e55fa5c079eeba5b1a2762d6",
+      "image_hash": "9825820cbe7a46dd398762d203bd7ff3a3bff75ae12f3fc0bd0fc02a8db0837c",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "30.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "01.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "02.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "03.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "15-30 ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "04.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "05.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "06.12.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        }
+      ]
+    },
+    "23.11.2026-29.11.2026|«20» ноября 2026": {
+      "week_id": "23.11.2026-29.11.2026|«20» ноября 2026",
+      "header_range_text": "23.11.2026 – 29.11.2026",
+      "approval_date": "«20» ноября 2026",
+      "content_hash": "189fe8efcde0163663e8544ca7a26a8d9a0dd3d2ca20924fed9ffbc035563ca1",
+      "image_hash": "5e7f35cae24aab74e93fb213ccdd33b2738006c01837a29fe587a980f63eb7f3",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "23.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-8",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-8",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "24.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "25.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "26.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "27.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "БАССЕЙН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СКАН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "28.11.2026",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "29.11.2026",
+          "lessons": []
+        }
+      ]
+    },
+    "16.11.2026-22.11.2026|«13» ноября 2026": {
+      "week_id": "16.11.2026-22.11.2026|«13» ноября 2026",
+      "header_range_text": "16.11.2026 – 22.11.2026",
+      "approval_date": "«13» ноября 2026",
+      "content_hash": "a9609f2400c49d36dcca5dc7c53f33809c33859757aa9b2d76544d9677e2bf75",
+      "image_hash": "bc3d6765238ed6a7922bfc625df8d445ce9fdc382d46120edb593197ce113e58",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "16.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "17.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "18.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "БАССЕЙН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СКАН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "19.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "20.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "21.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "22.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        }
+      ]
+    },
+    "09.11.2026-15.11.2026|«06» ноября 2026": {
+      "week_id": "09.11.2026-15.11.2026|«06» ноября 2026",
+      "header_range_text": "09.11.2026 – 15.11.2026",
+      "approval_date": "«06» ноября 2026",
+      "content_hash": "711d0e6626eb8f28458f3f95e9e9dd5a12b305c7b561507ab8a80bb87b72c26c",
+      "image_hash": "0725a432d16ba52051bf86a38b81e18a0cc138131b6a8e03e31391289bcff396",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "09.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "10.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "БАССЕЙН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СКАН",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "11.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "12.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "13.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "14.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "15.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        }
+      ]
+    },
+    "02.11.2026-08.11.2026|«30» октября 2026": {
+      "week_id": "02.11.2026-08.11.2026|«30» октября 2026",
+      "header_range_text": "02.11.2026 – 08.11.2026",
+      "approval_date": "«30» октября 2026",
+      "content_hash": "d32d68cdc58338e1818a114d3af0c131b08038f0c4ccb9b4e462e63bc761b82d",
+      "image_hash": "4f325cb776fbe37d9d05ad9aec57460214db8348bd158aba7a46c666ccd830a4",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "02.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "03.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "04.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ПРАЗДНИЧНЫЙ ДЕНЬ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "05.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "06.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "07.11.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "08.11.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        }
+      ]
+    },
+    "26.10.2026-01.11.2026|«23» октября 2026": {
+      "week_id": "26.10.2026-01.11.2026|«23» октября 2026",
+      "header_range_text": "26.10.2026 – 01.11.2026",
+      "approval_date": "«23» октября 2026",
+      "content_hash": "52974336eb0f262591c8f9ca75c58fbe4571b876dd8a933baf32835e5f6adca0",
+      "image_hash": "23599f0f22696ab57fe5fde7b2b865839fd65c7118d31b228e008d32ca16ac09",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "26.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "27.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "28.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "29.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "30.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-00 ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "31.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "01.10.2026",
+          "lessons": []
+        }
+      ]
+    },
+    "19.10.2026-25.10.2026|«16» октября 2026": {
+      "week_id": "19.10.2026-25.10.2026|«16» октября 2026",
+      "header_range_text": "19.10.2026 – 25.10.2026",
+      "approval_date": "«16» октября 2026",
+      "content_hash": "8390faf2e355080d5c8e2f0dd0066c66652194d03282f2ed08ff07790652d5ed",
+      "image_hash": "92a0fa7eebea345e77c0e67ca872947941a5f83d333d23b2d6e97bc4563e6df7",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "19.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "20.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "21.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "22.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "23.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "12-30 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "24.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "25.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-8",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        }
+      ]
+    },
+    "12.10.2026-18.10.2026|«09» октября 2026": {
+      "week_id": "12.10.2026-18.10.2026|«09» октября 2026",
+      "header_range_text": "12.10.2026 – 18.10.2026",
+      "approval_date": "«09» октября 2026",
+      "content_hash": "03ec71021d2c93da984b6cd66325b759d2445f8b90ba259c4bbd2c26653abcb7",
+      "image_hash": "0ce1b2fdb0faeb49dd026683829604a046660b6e3fa3c76d9f8e75125e882fa0",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "12.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "13.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "14.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "15.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "16.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "12-00 ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "1-13",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "17.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "18.10.2026",
+          "lessons": []
+        }
+      ]
+    },
+    "05.10.2026-11.10.2026|«02» октября 2026": {
+      "week_id": "05.10.2026-11.10.2026|«02» октября 2026",
+      "header_range_text": "05.10.2026 – 11.10.2026",
+      "approval_date": "«02» октября 2026",
+      "content_hash": "33400bef96a9fef2261cafad99cf5ae2dae5257d0f178d96bbfffe3e41e752af",
+      "image_hash": "1aae67345af89a418cbab9f2a7329f5dc0834d7bbbaaf4d87b110646e0e3e15d",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "05.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "06.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "07.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "08.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "09.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "17-00 ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "10.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-13",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "11.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-15 ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        }
+      ]
+    },
+    "28.09.2026-04.10.2026|«25» сентября 2026": {
+      "week_id": "28.09.2026-04.10.2026|«25» сентября 2026",
+      "header_range_text": "28.09.2026 – 04.10.2026",
+      "approval_date": "«25» сентября 2026",
+      "content_hash": "292679e12d339631e7097508b37f6a2f292e4b544bd7a851cdae9f17943fc147",
+      "image_hash": "340f0b2fe0869a43f9ea3743432a9e837aeb13e7689fcae53e5c0535df65b68b",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "28.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "29.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "30.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "01.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "02.10.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "03.10.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-13",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "04.10.2026",
+          "lessons": []
+        }
+      ]
+    },
+    "21.09.2026-27.09.2026|«18» сентября 2026": {
+      "week_id": "21.09.2026-27.09.2026|«18» сентября 2026",
+      "header_range_text": "21.09.2026 – 27.09.2026",
+      "approval_date": "«18» сентября 2026",
+      "content_hash": "f512de8ddfb5345ad413da7e6a836ead31275ba2e9aa6a70fd40b8b2df2de203",
+      "image_hash": "279b59eda7272e0f0971a98f60167b784470f9a090fe46a05c4b28c8e540a94f",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "21.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "9-00 ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "22.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "23.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "24.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "25.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "15-00 ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ГРАЖДАНСКИЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "26.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "10-00 УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "УГОЛОВНЫЙ ПРОЦЕСС",
+              "lesson_type": "ЛЕК",
+              "room": "2-13",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "27.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-15 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        }
+      ]
+    },
+    "14.09.2026-20.09.2026|«11» сентября 2026": {
+      "week_id": "14.09.2026-20.09.2026|«11» сентября 2026",
+      "header_range_text": "14.09.2026 – 20.09.2026",
+      "approval_date": "«11» сентября 2026",
+      "content_hash": "23b3d61e7ea04c851d0ad8a89eff218242f61bbda733b84bb13c127519fc4852",
+      "image_hash": "3c4bd36f872b84cd0559f380356f7c939a2f53a66f2830d25c3d98514af88492",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "14.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЗЕМЕЛЬНОЕ ПРАВО",
+              "lesson_type": "ЛАБ",
+              "room": "2-4",
+              "teacher": "РАХМАТУЛИН З.Р."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "15.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "16.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "17.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "18.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "17-00 ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "19.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ОСНОВЫ ВОЕННОЙ ПОДГОТОВКИ",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ЩЕКИН А.Ю."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "20.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "13-00 КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "КРИМИНАЛИСТИКА",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКАЯ А.С."
+            }
+          ]
+        }
+      ]
+    },
+    "07.09.2026-13.09.2026|«04» сентября 2026": {
+      "week_id": "07.09.2026-13.09.2026|«04» сентября 2026",
+      "header_range_text": "07.09.2026 – 13.09.2026",
+      "approval_date": "«04» сентября 2026",
+      "content_hash": "2769287a8df1b2c360d1a701edcc529d993001a21029a134b277fc16fed9fef0",
+      "image_hash": "6e2b037dfc90597c912fce136b0e081f83b33bb8446c0d18eadfbfebb879c7c6",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "07.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "08.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "16-30 ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ГРАЖДАНСКОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "БРЯНСКИЙ Д.П."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "09.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "ПР",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "10.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "11.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "12.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "13.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-15 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ПР",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        }
+      ]
+    },
+    "01.09.2026-06.09.2026|«28» августа 2026": {
+      "week_id": "01.09.2026-06.09.2026|«28» августа 2026",
+      "header_range_text": "01.09.2026 – 06.09.2026",
+      "approval_date": "«28» августа 2026",
+      "content_hash": "e3658acfd68b045ae3be2b79923b72ae494184847587690ab4520b84a325067d",
+      "image_hash": "f4a15565c6dad8bbc95156056e0f7ceddbec2cfe8044abb7714ad071d4fd9509",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "01.09.2026",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "02.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ДЕНЬ САМОСТОЯТЕЛЬНОЙ ПОДГОТОВКИ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "03.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-15 УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "УГОЛОВНОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            },
+            {
+              "time_slot": "1550-1720",
+              "pair_num": "5",
+              "discipline": "ПРОТИВОДЕЙСТВИЕ ДОЛЖНОСТНЫМ ПРЕСТУПЛЕНИЯМ В СФЕРЕ ЗЕМЕЛЬНО-ИМУЩЕСТВЕННЫХ ОТНОШЕНИЙ",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ТЕПЛЯШИН П.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "04.09.2026",
+          "lessons": [
+            {
+              "time_slot": "830-1000",
+              "pair_num": "1",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ТРУДОВОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "3-9",
+              "teacher": "СОРОКУН П.В."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "12-15 ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "",
+              "teacher": "ИЛЬИНА О.В."
+            },
+            {
+              "time_slot": "1400-1530",
+              "pair_num": "4",
+              "discipline": "ЭЛЕКТИВНЫЕ КУРСЫ ПО ФИЗИЧЕСКОЙ КУЛЬТУРЕ И СПОРТУ",
+              "lesson_type": "СПОРТЗАЛ",
+              "room": "",
+              "teacher": "ИЛЬИНА О.В."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "05.09.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "10-15 ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            },
+            {
+              "time_slot": "1215-1345",
+              "pair_num": "3",
+              "discipline": "ЭКОЛОГИЧЕСКОЕ ПРАВО",
+              "lesson_type": "ЛЕК",
+              "room": "2-4",
+              "teacher": "ШВОРОБ В.Н."
+            }
+          ]
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "06.09.2026",
+          "lessons": []
+        }
+      ]
+    }
+  },
+  "last_check_iso": "2026-12-24T16:59:03.664007+07:00"
+}

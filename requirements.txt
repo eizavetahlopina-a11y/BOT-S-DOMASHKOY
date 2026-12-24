@@ -1,0 +1,8 @@
+python-telegram-bot==21.6
+APScheduler==3.10.4
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+requests>=2.32.0
+python-dotenv>=1.0.1
+pillow>=10.0.0
+tzdata>=2024.1
