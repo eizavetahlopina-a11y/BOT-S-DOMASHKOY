@@ -115,7 +115,13 @@ async def maybe_daily_briefing(
 async def run_once(service: ScheduleBotService, bot_token: str) -> None:
     async with Bot(token=bot_token) as bot:
         app = SimpleNamespace(bot=bot)
-        await service.sync_and_notify(app)
+        if service._cache_is_fresh():
+            logger.info(
+                "Облако проверялось недавно — пропуск скачивания PDF "
+                "(команды и сводка всё равно обрабатываются)."
+            )
+        else:
+            await service.sync_and_notify(app)
         await process_updates(service, bot, app)
         await maybe_daily_briefing(service, app)
         service.storage.save()
