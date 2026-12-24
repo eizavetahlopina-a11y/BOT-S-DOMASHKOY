@@ -1,0 +1,62 @@
+name: Schedule bot (one-shot)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: schedule-bot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Seed state on first run
+        run: |
+          mkdir -p data
+          cp -n deploy_seed/state.json data/state.json 2>/dev/null || true
+          cp -n deploy_seed/weblink_base.txt data/weblink_base.txt 2>/dev/null || true
+
+      - name: Check schedule and answer commands
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          SCHEDULE_URL: ${{ secrets.SCHEDULE_URL }}
+          TIMEZONE: Asia/Krasnoyarsk
+          DAILY_HOUR: "7"
+          DAILY_MINUTE: "30"
+          CHECK_INTERVAL_MINUTES: "15"
+          DATA_DIR: data
+        run: python -m src.once
+
+      - name: Persist state back to repo
+        run: |
+          # Один коммит в сутки поддерживает активность репозитория,
+          # чтобы GitHub не отключил расписание за 60 дней без активности.
+          TODAY=$(date -u +%F)
+          if [ "$(cat data/last_run.txt 2>/dev/null || true)" != "$TODAY" ]; then
+            echo "$TODAY" > data/last_run.txt
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f data/state.json data/weblink_base.txt data/last_run.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update schedule bot state"
+            git push
+          fi
