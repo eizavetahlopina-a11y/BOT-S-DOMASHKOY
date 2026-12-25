@@ -3,14 +3,74 @@
     1186471867,
     7622953786
   ],
-  "pdf_hash": "8fe1c8beeec3d0c5366d48e42c2aede8ee83496b8f8acc196c89a2e7edfa0751",
+  "pdf_hash": "d8580303e241fb689910c8fa6c8f38d8434ffa8b001ae465dcf8cb173c3067dc",
   "weeks": {
+    "28.12.2026-03.01.2027|«25» декабря 2026": {
+      "week_id": "28.12.2026-03.01.2027|«25» декабря 2026",
+      "header_range_text": "28.12.2026 – 03.01.2027",
+      "approval_date": "«25» декабря 2026",
+      "content_hash": "b58e4eceb2a1e056dea0e30282b1950821867cd70d5fe38e23c0b1e019dca64d",
+      "image_hash": "f48a7c5c895db2f624b1183b115e3ef2d0cdc9e2f5da02a396fd3b40dff91d82",
+      "days": [
+        {
+          "weekday_name": "Понедельник",
+          "weekday_index": 0,
+          "date_str": "28.12.2026",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Вторник",
+          "weekday_index": 1,
+          "date_str": "29.12.2026",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Среда",
+          "weekday_index": 2,
+          "date_str": "30.12.2026",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Четверг",
+          "weekday_index": 3,
+          "date_str": "31.12.2026",
+          "lessons": [
+            {
+              "time_slot": "1015-1145",
+              "pair_num": "2",
+              "discipline": "ПРАЗДНИЧНЫЙ ДЕНЬ",
+              "lesson_type": "",
+              "room": "",
+              "teacher": ""
+            }
+          ]
+        },
+        {
+          "weekday_name": "Пятница",
+          "weekday_index": 4,
+          "date_str": "01.12.2027",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Суббота",
+          "weekday_index": 5,
+          "date_str": "02.12.2027",
+          "lessons": []
+        },
+        {
+          "weekday_name": "Воскресенье",
+          "weekday_index": 6,
+          "date_str": "03.12.2027",
+          "lessons": []
+        }
+      ]
+    },
     "21.12.2026-27.12.2026|«18» декабря 2026": {
       "week_id": "21.12.2026-27.12.2026|«18» декабря 2026",
       "header_range_text": "21.12.2026 – 27.12.2026",
       "approval_date": "«18» декабря 2026",
       "content_hash": "683014a0e356c57ef300cafd682edc6ca93285b664a90ad830425bd964d2c22c",
-      "image_hash": "43f26492d770818aac18cb0988a3389fee153648c48af5d1cca14a15ef946e6f",
+      "image_hash": "705d02a873911ad6ec38e1166cd0f972ad2224e964d778b3c92c87881be38230",
       "days": [
         {
           "weekday_name": "Понедельник",
@@ -1632,7 +1692,7 @@
       "header_range_text": "19.10.2026 – 25.10.2026",
       "approval_date": "«16» октября 2026",
       "content_hash": "8390faf2e355080d5c8e2f0dd0066c66652194d03282f2ed08ff07790652d5ed",
-      "image_hash": "92a0fa7eebea345e77c0e67ca872947941a5f83d333d23b2d6e97bc4563e6df7",
+      "image_hash": "b48025e73205ebfee7a9a87c87d12c62214bbb0dc7b3a76ba39a08a866ada053",
       "days": [
         {
           "weekday_name": "Понедельник",
@@ -3015,7 +3075,7 @@
       ]
     }
   },
-  "last_check_iso": "2026-12-25T10:14:33.973393+07:00",
+  "last_check_iso": "2026-12-25T17:48:29.316863+07:00",
   "update_offset": 443409708,
   "last_briefing_date": null
 }
